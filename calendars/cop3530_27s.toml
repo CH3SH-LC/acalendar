@@ -1,0 +1,39 @@
+first_day = '2027-01-11'
+last_day = '2027-05-01'
+spring_break = '2027-03-22'
+
+module_titles = """
+01. Course Introduction, and Environment Overview
+02. Modular Design, GNU Make and Testing
+03. Memory Management and Rule of Three
+04. Algorithm Analysis and Searching
+05. Recursion; Midterm review
+06. Midterm 1 (first class); C++ Templates
+07. Linear ADTs and Linked Lists
+08. Stack, Queue and Deque ADTs
+09. Sorting Algorithms
+10. Hashing; Midterm review
+11. Midterm 2 (first class); Trees
+12. Trees (cont.), Heap and Priority Queue
+13. Graphs
+14. Graphs cont.; Final review
+15. Final Exam
+"""
+
+module_events = """
+01. First-week Attendance due
+02.
+03. Checkpoint 1 due
+04.
+05.
+06. Midterm 1, Project 1 due
+07.
+08. Checkpoint 2 due
+09.
+10.
+11. Midterm 2, Project 2 due
+12.
+13.
+14. Project 3 due
+15. Final exam, schedule
+"""

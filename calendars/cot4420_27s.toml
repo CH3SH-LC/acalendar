@@ -1,0 +1,40 @@
+first_day = '2027-01-11'
+last_day = '2027-05-01'
+spring_break = '2027-03-22'
+thanksgiving_break = ''
+
+module_titles = """
+01. Introduction, Math
+02. Math (cont.)
+03. Formal Languages, Finite Automata
+04. Non-Determinism
+05. Regular Expressions
+06. Midterm 1
+07. Pumping Lemma 1, Context-Free Grammars
+08. Context-Free Grammars
+09. CFGs, Context-Free Languages
+10. Pumping Lemma 2, Turing Machines, TM Variants
+11. Midterm 2
+12. Non-Deterministic TMs
+13. Church-Turing Thesis
+14. Decidable and Undecidable Languages
+15. Finals Exam
+"""
+
+module_events = """
+01. Attendance due
+02.
+03.
+04.
+05.
+06.
+07.
+08.
+09.
+10.
+11.
+12.
+13.
+14.
+15. Final exam, schedule
+"""

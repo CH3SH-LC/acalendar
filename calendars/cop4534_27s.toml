@@ -1,0 +1,40 @@
+first_day = '2027-01-11'
+last_day = '2027-05-01'
+spring_break = '2027-03-22'
+thanksgiving_break = ''
+
+module_titles = """
+01. Course Introduction; Environment Overview
+02. Algorithm analysis; Amortized analysis
+03. Trees; Self-balancing trees; AVL trees
+04. B-trees; Algorithm classification
+05. Brute-force; Backtracking; Genetic algorithms
+06. Midterm 1; Divide and Conquer
+07. Solve recurrences
+08. Combinatorics and counting
+09. Greedy algorithms 1
+10. Midterm 2; Dynamic programming 1
+11. Dynamic programming 2
+12. Graph representations and algorithms 1
+13. Graph representations and algorithms 2
+14. Final review; Practice
+15. Final Exam
+"""
+
+module_events = """
+01. Attendance due
+02.
+03.
+04.
+05. Project 1 due
+06. Midterm 1
+07.
+08. Project 2 due
+09.
+10.
+11. Midterm 2, Project 3 due
+12.
+13.
+14. Project 4 due
+15. Final exam, schedule
+"""
